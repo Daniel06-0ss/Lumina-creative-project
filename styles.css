@@ -1,0 +1,346 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: rgb(245, 235, 218);
+  --small-max-width: 900px;
+  --logo-width: 100px;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  line-height: 1.6;
+}
+
+img {
+  width: 100%;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+ul {
+  list-style-type: none;
+}
+
+/* HEADER */
+/* HOME PAGE  */
+.header {
+  display: flex;
+  margin: 10px auto;
+  max-width: var(--small-max-width);
+  justify-content: space-between;
+  padding: 15px;
+
+  .header-left .logo {
+    width: var(--logo-width);
+  }
+
+  .header-right .navigation {
+    display: flex;
+    gap: 30px;
+  }
+
+  .header-right .navigation .focus {
+    background: var(--primary-color);
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 24px;
+  }
+}
+
+/* TEXT SPACE */
+
+.text-space {
+  max-width: var(--small-max-width);
+  margin: 150px auto;
+  text-align: center;
+
+  p {
+    font-size: 30px;
+  }
+
+  .focus {
+    background: var(--primary-color);
+    padding: 10px 20px;
+    font-weight: 700;
+    font-size: 30px;
+  }
+}
+
+/* IMAGE SPACE */
+
+.images-flex {
+  display: flex;
+  max-width: 1100px;
+  gap: 15px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+
+  .image {
+    width: calc((100% - 45px) / 3);
+    border-radius: 10px;
+  }
+
+  .image:hover {
+    filter: opacity(50%);
+    /* width: 400px; */
+  }
+}
+
+/* FOOTER */
+
+.footer {
+  border-top: 1px dotted #bdb7b7;
+  margin-top: 40px;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  padding: 20px;
+  gap: 150px;
+
+  .logo {
+    width: var(--logo-width);
+    &:hover {
+      width: 150px;
+    }
+  }
+
+  .follow-us {
+    gap: 20px;
+  }
+
+  .fa-brands {
+    font-size: 24px;
+    text-decoration: none;
+    width: 30px;
+  }
+
+  .follow-us h3 {
+    margin-bottom: 15px;
+  }
+
+  .fa-facebook-f:hover {
+    background-color: blue;
+    font-size: 30px;
+    color: white;
+    padding: 3px;
+    border-radius: 12px;
+  }
+
+  .fa-x-twitter:hover {
+    color: black;
+    font-size: 30px;
+  }
+
+  .fa-instagram:hover {
+    color: purple;
+    font-size: 30px;
+  }
+
+  .fa-pinterest-p:hover {
+    color: red;
+    font-size: 30px;
+  }
+
+  .fa-tumblr:hover {
+    color: white;
+    background-color: black;
+    font-size: 30px;
+    padding: 3px;
+    border-radius: 12px;
+  }
+}
+
+/* ABOUT PAGE */
+.services {
+  background: #333;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  padding: 40px;
+
+  h2 {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .cards {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+
+    .card {
+      flex: 1;
+      box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.1);
+      border-radius: 10px;
+      padding: 10px;
+
+      h2 {
+        text-align: left;
+        margin-bottom: 10px;
+      }
+    }
+  }
+}
+/* TEAM SPACE */
+
+.team {
+  display: flex;
+  flex-direction: column;
+
+  h2 {
+    text-align: center;
+    margin: 30px 0;
+  }
+
+  .our-team {
+    display: flex;
+    margin: 50px auto;
+    justify-content: center;
+    text-align: center;
+    max-width: 90%;
+    gap: 15px;
+
+    .team-member {
+      border-radius: 10px;
+
+      &:hover {
+        filter: opacity(50%);
+      }
+    }
+  }
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  margin: 0 auto;
+  width:;
+}
+
+.visually-hidden {
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+/* form {
+  margin: 20px auto;
+  max-width: 900px;
+} */
+
+.form-group {
+  margin: 20px auto;
+  max-width: 900px;
+  input {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #cac8c8;
+    outline: none;
+    padding: 15px;
+  }
+
+  #message {
+    width: 100%;
+    resize: none;
+    height: 200px;
+    border: none;
+    border-bottom: 1px solid #cac8c8;
+    outline: none;
+    padding: 15px;
+  }
+  .btn {
+    width: 100%;
+    border: 1px solid #333;
+    /* border-bottom: 1px solid #cac8c8; */
+    outline: none;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: white;
+
+    &:hover {
+      background-color: #333;
+      color: white;
+    }
+  }
+}
+
+/* MEDIA QUERRIES */
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .text-space {
+    margin: 100px auto;
+  }
+
+  .images-flex {
+    display: flex;
+    flex-wrap: wrap;
+    width: 90vw;
+    gap: 10px;
+    margin: 10px auto;
+    justify-content: center;
+
+    .image {
+      width: calc((100% - 10px) / 2);
+    }
+
+    img {
+      width: 100%;
+      /* display: block; */
+    }
+  }
+
+  .text-space {
+    width: 90%;
+  }
+
+  .services .cards {
+    flex-direction: column;
+  }
+
+  .team .our-team {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .footer {
+    height: 300px;
+    flex-direction: column;
+    gap: 20px;
+
+    h3 {
+      margin-bottom: 10px;
+      font-size: 16px;
+      font-weight: 800;
+    }
+  }
+
+  .reach-out {
+    margin: 0 auto;
+    width: 95%;
+  }
+}
